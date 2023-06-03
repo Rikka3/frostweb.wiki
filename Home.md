@@ -1,4 +1,5 @@
-**Welcome to the Wiki**
-Need help installing? [Check ME](blank)
+# **Welcome to the Wiki**
 
-_FAQ and Support_
+## Need help installing? [Check ME](blank)
+
+### _FAQ and Support_
